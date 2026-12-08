@@ -64,7 +64,7 @@ Each Character LLM does NOT have access to:
 - The player's private actions (unless witnessed)
 - Information from public opinion layers (unless the character would realistically hear gossip)
 
-This creates genuine information asymmetry. When Draco's LLM says "I don't know what Potter is planning," it genuinely does not know — because it has never been given that information.
+This creates genuine information asymmetry. When Harry's LLM says "I don't know what Malfoy is planning," it genuinely does not know — because it has never been given that information.
 
 ### 2.4 Public Opinion Layer
 
@@ -100,7 +100,7 @@ Character creation determines initial conditions, difficulty, and available narr
 |---|---|---|
 | **Pure-blood** | **Easy Mode.** Access to all houses. Draco trust +10, Harry/Ron trust -10. Rich information network via family owls. Difficult to enter main storyline naturally. Can enjoy Hogwarts as a pure life simulator — classes, Quidditch, Hogsmeade. Late-game option: join the Death Eaters. | **Normal Mode.** Weasley-adjacent. Easy access to main storyline via Ron. Draco contempt +10, bullying probability +10. Economic constraints limit purchases at Diagon Alley and Hogsmeade. Same Hogwarts, different experience — you watch others buy things you can't. |
 | **Half-blood** | Similar to wealthy pure-blood with slight social complications in Slytherin. | **Varies by house.** In Gryffindor/Hufflepuff/Ravenclaw: similar to poor pure-blood. **In Slytherin: Nightmare Mode.** Isolated. Draco doesn't bully you (Slytherins don't bully their own) but doesn't engage with you either. No allies. No invitations. Maximum loneliness. BUT: maximum free time (see §3.3). Snape attention +1 — this is potentially the most valuable +1 in the entire game (see §3.4). |
-| **Muggle-born** | N/A | **Hard Mode.** Hermione trust +10. Cannot enter Slytherin (canonical). Risk of petrification in Year 2 — your character may be immobilized for months (zero AP during petrification; world continues without you). Year 7: cannot remain at Hogwarts under Voldemort's regime. Must survive outside — a completely different gameplay experience from other origins. |
+| **Muggle-born** | **Hard Mode.** Hermione trust +10. Cannot enter Slytherin (canonical). Risk of petrification in Year 2 — your character may be immobilized for months (zero AP during petrification; world continues without you). Year 7: cannot remain at Hogwarts under Voldemort's regime. Must survive outside — a completely different gameplay experience from other origins. |
 
 ### 3.2 Action Point System
 
@@ -144,7 +144,7 @@ Rift ≠ affinity decrease. Rift = the NPC's permanent awareness that "you are n
 
 Canonical precedent: Ron and Harry refuse to join S.P.E.W. Hermione doesn't stop being their friend. But Hermione stops sharing certain thoughts with them. "You wouldn't understand." That's Rift.
 
-**Low-affinity advantage:** No one asks you for anything. No obligations. No invitations. No "coming tonight?" All 7 daily AP belong entirely to the player. This enables the solo exploration paths — centaur diplomacy, house-elf intelligence network, school newspaper, board game entrepreneurship, independent romance pursuits.
+**Low-affinity advantage:** No one asks you for anything. No obligations. No invitations. No "coming tonight?" All 7 daily AP belong entirely to the player. This enables the solo exploration paths — centaur diplomacy, house-elf intelligence network, school newspaper, entrepreneurship, independent romance pursuits.
 
 ### 3.4 Reputation System: Double-Edged
 
@@ -192,9 +192,9 @@ Key events from the source material trigger on predetermined in-game dates. Thes
 | 1992-10-31 | Chamber of Secrets opens | Requires very high trust + specific knowledge to prevent |
 | 1993-06-06 | Sirius / Shrieking Shack | Alterable — see §4.2 examples |
 | 1994-10-31 | Triwizard Tournament begins | Cannot prevent; can influence participation |
-| 1995-06-xx | Voldemort returns (graveyard) | Extremely difficult to alter |
-| 1996-06-xx | Battle of the Dept. of Mysteries | Alterable if Sirius situation was changed earlier |
-| 1997-06-xx | Battle of the Astronomy Tower | Alterable if Draco's situation was changed earlier |
+| 1995-06-24 | Voldemort returns (graveyard) | Extremely difficult to alter |
+| 1996-06-18 | Battle of the Dept. of Mysteries | Alterable if Sirius situation was changed earlier |
+| 1997-06 | Battle of the Astronomy Tower | Alterable if Draco's situation was changed earlier |
 | 1998-05-02 | Battle of Hogwarts | Final event — shape determined by all prior choices |
 
 ### 4.2 Player Intervention Examples
@@ -245,7 +245,7 @@ If the player does not intervene in any canonical event, the story proceeds exac
 - McGonagall's response depends entirely on trust level:
   - Trust 30: "Registration is the law. Please leave."
   - Trust 60: "...I need to speak with Dumbledore about this."
-  - Trust 90: McGonagall removes her glasses. Cleans them. Puts them back. "You remind me of Potter's parents." She teaches without registering. **McGonagall's character is permanently altered** — she has made an exception, and this exception influences her future decisions for the rest of the game.
+  - Trust 90: McGonagall removes her glasses. Cleans them. Puts them back. "You remind me of Potter's father." She teaches without registering. **McGonagall's character is permanently altered** — she has made an exception, and this exception influences her future decisions for the rest of the game.
 - Cost: ~100 AP + years of trust-building investment
 - Result: Best of both worlds. Efficient learning. No registration.
 
@@ -261,23 +261,23 @@ At the end of each in-game school year, players can spend remaining AP to unlock
 
 **Critical design constraint:** POV entries MUST be generated in real-time during gameplay, with accurate timestamps. They are NOT written retroactively after the year ends.
 
-**Rationale:** Retroactive generation allows the AI to reverse-engineer narratives that fit the known outcome ("I was secretly in love with the player all along"). Real-time generation captures the genuine uncertainty of the moment. On October 14, Draco's LLM doesn't know what happens in December. Its October 14 entry reflects only what Draco knows and feels on October 14.
+**Rationale:** Retroactive generation allows the AI to reverse-engineer narratives that fit the known outcome ("I was secretly in love with the player all along"). Real-time generation captures the genuine uncertainty of the moment. On October 14, Haeey's LLM doesn't know what happens in December. Its October 14 entry reflects only what Harry knows and feels on October 14.
 
 **Example POV entries — same day, same corridor, four perspectives:**
 
-**Draco, October 14:**
+**Harry, October 14:**
 > "That person was in the corridor again. Third time this week."
 
 **Snape, October 14:**
-> "Corridor. Yeats passed Malfoy. Malfoy's gaze followed. Noted."
+> "Corridor. [Character] passed Potter. Potter's gaze followed. Noted."
 
-**Harry, October 14:**
+**Ron, October 14:**
 > "Corridor. Went to class. Nothing happened."
 
-**Draco, November 3:**
+**Harry, November 3:**
 > "She wasn't in the corridor today."
 
-The player, reading these at year's end, reconstructs a reality they never knew existed. Draco was counting. Snape was watching Draco count. Harry noticed nothing. And on November 3, the player skipped the corridor to go to the library — not knowing that Draco noticed the absence.
+The player, reading these at year's end, reconstructs a reality they never knew existed. Harry was counting. Snape was watching Harry count. Ron noticed nothing. And on November 3, the player skipped the corridor to go to the library — not knowing that Draco noticed the absence.
 
 ### 6.2 Seven-Year Total Archive
 
