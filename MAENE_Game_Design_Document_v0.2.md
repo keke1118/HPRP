@@ -34,7 +34,7 @@ Character Layer:  LLM-1 (Harry)     LLM-4 (Snape)      LLM-7 (Voldemort)
                   LLM-2 (Hermione)  LLM-5 (Dumbledore)  LLM-8 (Fudge)
                   LLM-3 (Ron)       LLM-6 (Draco)       LLM-9 (Umbridge)
                                                           LLM-10 (Lucius)
-       ↕
+etc.       ↕
 Public Opinion Layer:
        LLM-P1 (Gryffindor opinion)
        LLM-P2 (Slytherin opinion)
@@ -79,7 +79,7 @@ Independent AI modules that simulate collective sentiment. Each module:
 Each house has its own information culture, reflecting canonical characterization:
 
 - **Gryffindor opinion:** Fast-spreading, loud, emotionally driven, often inaccurate. Gossip passes through three people and mutates. The quickest to react, the least reliable.
-- **Slytherin opinion:** Private, family-network-based, politically calculated. Information arrives via owl post from parents. "Draco, I've heard that the Ministry…" Slow but high-value intelligence.
+- **Slytherin opinion:** Private, family-network-based, politically calculated. Information arrives via owl post from parents. "Son, I've heard that the Ministry…" Slow but high-value intelligence.
 - **Ravenclaw opinion:** Analytical, slow, source-checked. "According to records, this is the seventh student this century to…" Accurate but delayed — by the time Ravenclaw confirms something, Gryffindor has already spread four versions.
 - **Hufflepuff opinion:** Kitchen-sourced via house-elves. Ground-truth intelligence. House-elves clean every room, hear every conversation, see every secret. Hufflepuff has access to the most accurate information in the castle — and the least idea what to do with it.
 - **Faculty opinion:** Professional layer, separate from student gossip. Occasionally leaks into student layer (a student overhears McGonagall in the corridor). Faculty members have their own internal dynamics — McGonagall, Snape, and Umbridge interpret the same event differently.
@@ -98,7 +98,7 @@ Character creation determines initial conditions, difficulty, and available narr
 
 | | Wealthy | Poor |
 |---|---|---|
-| **Pure-blood** | **Easy Mode.** Access to all houses (Slytherin-weighted). Draco trust +10, Harry/Ron trust -10. Rich information network via family owls. Difficult to enter main storyline naturally. Can enjoy Hogwarts as a pure life simulator — classes, Quidditch, Hogsmeade. Late-game option: join the Death Eaters. | **Normal Mode.** Weasley-adjacent. Easy access to main storyline via Ron. Draco contempt +10, bullying probability +10. Economic constraints limit purchases at Diagon Alley and Hogsmeade. Same Hogwarts, different experience — you watch others buy things you can't. |
+| **Pure-blood** | **Easy Mode.** Access to all houses. Draco trust +10, Harry/Ron trust -10. Rich information network via family owls. Difficult to enter main storyline naturally. Can enjoy Hogwarts as a pure life simulator — classes, Quidditch, Hogsmeade. Late-game option: join the Death Eaters. | **Normal Mode.** Weasley-adjacent. Easy access to main storyline via Ron. Draco contempt +10, bullying probability +10. Economic constraints limit purchases at Diagon Alley and Hogsmeade. Same Hogwarts, different experience — you watch others buy things you can't. |
 | **Half-blood** | Similar to wealthy pure-blood with slight social complications in Slytherin. | **Varies by house.** In Gryffindor/Hufflepuff/Ravenclaw: similar to poor pure-blood. **In Slytherin: Nightmare Mode.** Isolated. Draco doesn't bully you (Slytherins don't bully their own) but doesn't engage with you either. No allies. No invitations. Maximum loneliness. BUT: maximum free time (see §3.3). Snape attention +1 — this is potentially the most valuable +1 in the entire game (see §3.4). |
 | **Muggle-born** | N/A | **Hard Mode.** Hermione trust +10. Cannot enter Slytherin (canonical). Risk of petrification in Year 2 — your character may be immobilized for months (zero AP during petrification; world continues without you). Year 7: cannot remain at Hogwarts under Voldemort's regime. Must survive outside — a completely different gameplay experience from other origins. |
 
@@ -171,9 +171,9 @@ The same action produces different consequences depending on temperament:
 
 **Example: Simultaneously confessing romantic feelings to two characters.**
 
-| Temperament | Targets: Draco + Zabini | Targets: Draco + Harry |
+| Temperament | Targets: Harry + Ron | Targets: Harry + Draco |
 |---|---|---|
-| Playful | Low impact. "Oh, they're at it again." Gossip level: low. May attract characters who enjoy playfulness (e.g., Pansy). | Medium-high impact. Cross-faction scandal, but softened by "everyone knows they're not serious." |
+| Playful | Low impact. "Oh, they're at it again." Gossip level: low. May attract characters who enjoy playfulness (e.g., Fred&George). | Medium-high impact. Cross-faction scandal, but softened by "everyone knows they're not serious." |
 | Serious | High impact. Both targets feel genuinely betrayed. Gossip level: high — "the most serious person in school did WHAT?" Contrast amplifies shock. | **Maximum impact.** School-level event. Both house opinion systems explode simultaneously. Faculty opinion triggered. Front-page gossip for weeks. |
 
 ---
