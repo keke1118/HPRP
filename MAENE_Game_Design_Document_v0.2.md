@@ -277,7 +277,7 @@ At the end of each in-game school year, players can spend remaining AP to unlock
 **Harry, November 3:**
 > "She wasn't in the corridor today."
 
-The player, reading these at year's end, reconstructs a reality they never knew existed. Harry was counting. Snape was watching Harry count. Ron noticed nothing. And on November 3, the player skipped the corridor to go to the library — not knowing that Draco noticed the absence.
+The player, reading these at year's end, reconstructs a reality they never knew existed. Harry was counting. Snape was watching Harry count. Ron noticed nothing. And on November 3, the player skipped the corridor to go to the library — not knowing that Harry noticed the absence.
 
 ### 6.2 Seven-Year Total Archive
 
